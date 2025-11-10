@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block content %}
+<!-- Hero Section -->
+<section class="bg-gradient-to-r from-green-500 to-emerald-600 text-white rounded-3xl shadow-xl mt-8 p-12 text-center">
+  <h1 class="text-5xl font-extrabold mb-4 tracking-tight">
+    Your AI-Powered Personal Diet Planner 🍏
+  </h1>
+  <p class="text-lg text-green-100 mb-8 max-w-2xl mx-auto">
+    Get personalized meal plans, calorie goals, and healthy food recommendations tailored to your body type, goals, and preferences.  
+    Eat smarter — not lesser.
+  </p>
+
+  <a href="/planner"
+     class="bg-white text-green-700 font-semibold px-6 py-3 rounded-full text-lg shadow-lg hover:bg-green-100 transition">
+    🌿 Start My Plan
+  </a>
+</section>
+
+<!-- Features Section -->
+<section class="mt-16 text-center">
+  <h2 class="text-3xl font-bold text-green-700 mb-6">Why Choose Our Diet Planner?</h2>
+
+  <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+    <div class="bg-white shadow-lg rounded-2xl p-6 hover:-translate-y-1 transition">
+      <img src="https://cdn-icons-png.flaticon.com/512/2965/2965879.png" class="w-16 mx-auto mb-4" alt="">
+      <h3 class="text-xl font-semibold text-green-700 mb-2">AI-Generated Plans</h3>
+      <p class="text-gray-600">Get fully personalized diet suggestions created by smart AI logic based on your lifestyle.</p>
+    </div>
+
+    <div class="bg-white shadow-lg rounded-2xl p-6 hover:-translate-y-1 transition">
+      <img src="https://cdn-icons-png.flaticon.com/512/3144/3144406.png" class="w-16 mx-auto mb-4" alt="">
+      <h3 class="text-xl font-semibold text-green-700 mb-2">Calorie & BMI Tracking</h3>
+      <p class="text-gray-600">Understand your body metrics and maintain healthy balance through science-backed tracking.</p>
+    </div>
+
+    <div class="bg-white shadow-lg rounded-2xl p-6 hover:-translate-y-1 transition">
+      <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" class="w-16 mx-auto mb-4" alt="">
+      <h3 class="text-xl font-semibold text-green-700 mb-2">7-Day Meal Schedule</h3>
+      <p class="text-gray-600">Receive unique, easy-to-follow meal plans for every day of the week — no boring repeats!</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="mt-20 text-center bg-white p-10 rounded-3xl shadow-lg max-w-4xl mx-auto">
+  <h2 class="text-3xl font-bold text-green-700 mb-4">Ready to Begin Your Transformation?</h2>
+  <p class="text-gray-600 mb-8">Start your personalized diet journey today and make healthy eating effortless.</p>
+  <a href="/planner"
+     class="bg-green-600 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg hover:bg-green-700 transition">
+    🚀 Start Now
+  </a>
+</section>
+{% endblock %}

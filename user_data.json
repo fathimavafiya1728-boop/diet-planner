@@ -1,0 +1,106 @@
+[
+    {
+        "name": "anu",
+        "bmi": 24.0,
+        "bmi_status": "Normal weight",
+        "calories": 1215,
+        "goal": "weight_loss",
+        "diet_type": "vegetarian",
+        "week_plan": [
+            {
+                "day": "Day 1",
+                "breakfast": "Oats with fruits",
+                "lunch": "Vegetable biryani with dal",
+                "dinner": "Paneer curry & roti"
+            },
+            {
+                "day": "Day 2",
+                "breakfast": "Idli & chutney",
+                "lunch": "Rajma rice bowl",
+                "dinner": "Palak paneer with chapati"
+            },
+            {
+                "day": "Day 3",
+                "breakfast": "Fruit smoothie",
+                "lunch": "Veg pulao with curd",
+                "dinner": "Mixed veg curry"
+            },
+            {
+                "day": "Day 4",
+                "breakfast": "Poha with peanuts",
+                "lunch": "Dal khichdi",
+                "dinner": "Soya chunks curry"
+            },
+            {
+                "day": "Day 5",
+                "breakfast": "Paratha with curd",
+                "lunch": "Veg fried rice",
+                "dinner": "Methi dal with salad"
+            },
+            {
+                "day": "Day 6",
+                "breakfast": "Upma with nuts",
+                "lunch": "Chole rice",
+                "dinner": "Paneer tikka with salad"
+            },
+            {
+                "day": "Day 7",
+                "breakfast": "Multigrain toast",
+                "lunch": "Vegetable pasta",
+                "dinner": "Dal tadka & rice"
+            }
+        ]
+    },
+    {
+        "name": "anu",
+        "bmi": 18.5,
+        "bmi_status": "Normal weight",
+        "calories": 1170,
+        "goal": "weight_loss",
+        "diet_type": "vegetarian",
+        "week_plan": [
+            {
+                "day": "Day 1",
+                "breakfast": "Oats with fruits",
+                "lunch": "Vegetable biryani with dal",
+                "dinner": "Paneer curry & roti"
+            },
+            {
+                "day": "Day 2",
+                "breakfast": "Idli & chutney",
+                "lunch": "Rajma rice bowl",
+                "dinner": "Palak paneer with chapati"
+            },
+            {
+                "day": "Day 3",
+                "breakfast": "Fruit smoothie",
+                "lunch": "Veg pulao with curd",
+                "dinner": "Mixed veg curry"
+            },
+            {
+                "day": "Day 4",
+                "breakfast": "Poha with peanuts",
+                "lunch": "Dal khichdi",
+                "dinner": "Soya chunks curry"
+            },
+            {
+                "day": "Day 5",
+                "breakfast": "Paratha with curd",
+                "lunch": "Veg fried rice",
+                "dinner": "Methi dal with salad"
+            },
+            {
+                "day": "Day 6",
+                "breakfast": "Upma with nuts",
+                "lunch": "Chole rice",
+                "dinner": "Paneer tikka with salad"
+            },
+            {
+                "day": "Day 7",
+                "breakfast": "Multigrain toast",
+                "lunch": "Vegetable pasta",
+                "dinner": "Dal tadka & rice"
+            }
+        ]
+    }
+]
